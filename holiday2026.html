@@ -329,6 +329,12 @@
     background: rgba(242, 196, 90, .14); color: var(--gold);
     border: 1px solid rgba(242, 196, 90, .35);
   }
+  .pill-row.ideas { margin-top: -6px; }
+  .pill-row.ideas .pill {
+    font-weight: 500;
+    background: var(--card); color: var(--text);
+    border-color: var(--card-border);
+  }
 
 
   /* Photos: crossfading slideshow; each photo slowly pans or zooms while it's showing */
@@ -470,13 +476,17 @@
     </div>
   </section>
 
-  <!-- TODO: confirm price limit -->
   <section id="white-elephant">
     <h2><span class="emoji">🎁</span>White Elephant</h2>
-    <p class="lead">Bring one wrapped gift!</p>
+    <p class="lead">It's a re-gift exchange! Wrap up something you already own and are happy to pass on.</p>
     <div class="pill-row">
-      <span class="pill">💵 ~$25</span>
+      <span class="pill">💸 $0 budget</span>
       <span class="pill">🔁 2 steals max</span>
+    </div>
+    <div class="pill-row ideas" aria-label="Gift ideas">
+      <span class="pill">🍷 Unopened wine</span>
+      <span class="pill">📚 A favorite book</span>
+      <span class="pill">🍫 A fancy treat</span>
     </div>
     <div class="card">
       <ol class="rules">
