@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//samcreed.github.io//Holiday Party 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:holiday-party-2026-12-05@samcreed.github.io
+DTSTAMP:20261120T070000Z
+DTSTART:20261205T180000
+DTEND:20261205T220000
+SUMMARY:Kim & Sam’s Housewarming Holiday Party 🎄
+DESCRIPTION:Dinner at 7\, white elephant at 8. BYOB! Dress code: cocktail a
+ ttire and/or your best Christmas sweater. https://samcreed.github.io/holid
+ ay-party-2026/holiday2026.html
+URL:https://samcreed.github.io/holiday-party-2026/holiday2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Kim & Sam’s party is tomorrow! Bring a white elephant gift an
+ d something to drink!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
