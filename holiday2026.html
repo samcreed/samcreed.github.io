@@ -391,6 +391,27 @@
   .show-dots button[aria-current="true"]::before { background: var(--gold); transform: scale(1.25); }
   @media (prefers-reduced-motion: reduce) { .show-pause { display: none; } }
 
+  /* Dinner photos: one wide shot, then two squares */
+  .food-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 6px; }
+  .food-pics img {
+    display: block; width: 100%; height: auto;
+    aspect-ratio: 1; object-fit: cover;
+    border-radius: 14px; border: 1px solid var(--card-border);
+    background: var(--card);
+  }
+  .food-pics img.wide { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+  .credit { margin: 0 0 12px; font-size: 12px; color: var(--muted); text-align: right; }
+  .credit a { color: inherit; }
+
+  /* Game screenshot */
+  .shot {
+    margin: 0 0 12px;
+    border-radius: var(--radius); overflow: hidden;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, .35);
+  }
+  .shot img { display: block; width: 100%; height: auto; }
+
   main.wrap { padding-bottom: calc(env(safe-area-inset-bottom) + 48px); }
 </style>
 </head>
@@ -440,6 +461,7 @@
   <ul>
     <li><a href="#timeline">🕕 Timeline</a></li>
     <li><a href="#dinner">🍽️ Dinner</a></li>
+    <li><a href="#games">🎮 Jeopardy</a></li>
     <li><a href="#white-elephant">🎁 White Elephant</a></li>
     <li><a href="#photos">📸 Photos</a></li>
   </ul>
@@ -459,7 +481,11 @@
         <div><h3>Dinner</h3></div>
       </li>
       <li>
-        <time>8:00 PM</time>
+        <time>7:30 PM</time>
+        <div><h3>Holiday Jeopardy</h3></div>
+      </li>
+      <li>
+        <time>8:30 PM</time>
         <div><h3>White elephant</h3></div>
       </li>
     </ol>
@@ -467,12 +493,49 @@
 
   <section id="dinner">
     <h2><span class="emoji">🍽️</span>Dinner</h2>
-    <p class="lead">Dinner's catered!</p>
+    <p class="lead">Catered by <a href="https://www.rizsushi.com/catering">Riz Sushi</a>! 🍣</p>
+    <div class="food-pics">
+      <img class="wide" src="holiday-photos/riz-aburi.webp" width="1100" height="1100" alt="Platter of torched aburi oshi sushi" loading="lazy" decoding="async">
+      <img src="holiday-photos/riz-maki.webp" width="600" height="750" alt="Platter of maki rolls" loading="lazy" decoding="async">
+      <img src="holiday-photos/riz-oshi.webp" width="600" height="600" alt="Habanero salmon oshi held with chopsticks" loading="lazy" decoding="async">
+    </div>
+    <p class="credit">Photos: <a href="https://www.rizsushi.com/">Riz Sushi</a></p>
+    <div class="card">
+      <ul class="checklist">
+        <li data-icon="🍣"><strong>Aburi oshi</strong><p>Torched pressed sushi: berry ebi, habanero salmon, shichimi tuna</p></li>
+        <li data-icon="🍙"><strong>Maki</strong><p>Yuzu crab, curry dynamite, spicy pineapple salmon, negitoro</p></li>
+        <li data-icon="🥪"><strong>Katsu sandos</strong><p>Chicken katsu and menchi (beef cutlet) on Japanese milk bread</p></li>
+        <li data-icon="🍜"><strong>Chicken yakisoba</strong><p>Crispy chicken nuggets, mixed vegetables, egg noodles, yakisoba sauce, sesame seeds, scallions</p></li>
+        <li data-icon="🥗"><strong>Kale salad</strong><p>Chopped kale, lemon dill pepper dressing, shiso pickled onions, balsamic bread crumbs, pecorino</p></li>
+      </ul>
+    </div>
     <div class="card">
       <ul class="checklist">
         <li data-icon="🍷"><strong>BYOB!</strong><p>Bring your favorite drinks.</p></li>
         <li data-icon="⚠️"><strong>Food allergies?</strong><p>Text us!</p></li>
       </ul>
+    </div>
+  </section>
+
+  <section id="games">
+    <h2><span class="emoji">🎮</span>Holiday Jeopardy!</h2>
+    <p class="lead">Christmas trivia on the big screen!</p>
+    <figure class="shot">
+      <img src="holiday-photos/jeopardy.webp" width="1100" height="619" alt="Holiday Jeopardy board with three team scores" loading="lazy" decoding="async">
+    </figure>
+    <div class="pill-row">
+      <span class="pill">👥 3 teams</span>
+      <span class="pill">🔔 Buzz in</span>
+      <span class="pill">🎵 Name that tune</span>
+    </div>
+    <div class="card">
+      <ol class="rules">
+        <li>Split into 3 teams.</li>
+        <li>Pick a clue and buzz in first.</li>
+        <li>Answer as a question: "What is…?"</li>
+        <li>Wrong answers lose points.</li>
+        <li>Bet big on the Daily Double and Final Jeopardy!</li>
+      </ol>
     </div>
   </section>
 
